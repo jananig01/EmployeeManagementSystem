@@ -1,0 +1,163 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #14243b,
+        #1e3a5f,
+        #2563eb
+    );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Login Container */
+
+.login-container {
+    width: 100%;
+    max-width: 460px;
+    padding: 20px;
+}
+
+/* Login Card */
+
+.login-card {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 18px;
+
+    box-shadow:
+        0 15px 45px rgba(0, 0, 0, 0.20);
+}
+
+/* Header */
+
+.login-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.brand-icon {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background-color: #2563eb;
+    color: white;
+
+    font-size: 20px;
+    font-weight: 700;
+
+    border-radius: 15px;
+}
+
+.login-header h2 {
+    color: #14243b;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.login-header p {
+    color: #475569;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.login-header span {
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* Form */
+
+.form-label {
+    color: #334155;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.form-control {
+    padding: 12px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.form-control:focus {
+    border-color: #2563eb;
+
+    box-shadow:
+        0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* Login Button */
+
+.login-button {
+    width: 100%;
+    padding: 12px;
+
+    background-color: #2563eb;
+    color: white;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    border: none;
+    border-radius: 8px;
+
+    transition: background-color 0.2s;
+}
+
+.login-button:hover {
+    background-color: #1d4ed8;
+    color: white;
+}
+
+/* Login Note */
+
+.login-note {
+    margin-top: 25px;
+    padding-top: 20px;
+
+    border-top: 1px solid #e2e8f0;
+
+    text-align: center;
+    color: #64748b;
+    font-size: 13px;
+}
+
+/* Footer */
+
+.login-footer {
+    text-align: center;
+    color: #cbd5e1;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 480px) {
+
+    .login-card {
+        padding: 25px;
+    }
+
+    .login-header h2 {
+        font-size: 24px;
+    }
+
+}
