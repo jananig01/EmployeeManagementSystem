@@ -92,8 +92,7 @@ EmployeeManagementSystem/
 ### 1. Clone the repository
 
 ```bash
-git clone <repository-url>
-cd EmployeeManagementSystem
+git clone https://github.com/jananig01/EmployeeManagementSystem.gitcd EmployeeManagementSystem
 ```
 
 Replace `<repository-url>` with the actual GitHub
